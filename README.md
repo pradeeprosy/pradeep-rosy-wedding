@@ -1,6 +1,6 @@
-# Vikram & Nila — A Tamil wedding in 3D
+# Pradeep & Rosy — A Tamil wedding in 3D
 
-We built a wedding invitation as a walk through a Tamil temple. The visit begins among sky lanterns, descends toward the gopuram, passes through a pillared hall and courtyard, and ends beside a temple tank after dark. Along the way, guests can trace a kolam, light a brass lamp, explore the celebrations and seal their RSVP.
+We built a wedding invitation as a walk through a Tamil temple in Chennai. The visit begins among sky lanterns, descends toward the gopuram, passes through a pillared hall and courtyard, and ends beside a temple tank after dark. Along the way, guests can trace a kolam, light a brass lamp, explore the celebrations and seal their RSVP.
 
 ![Paper lanterns lift through clouds above the invitation title.](screenshots/lantern-opening.png)
 
@@ -72,6 +72,10 @@ We built a wedding invitation as a walk through a Tamil temple. The visit begins
 ### Shower Your Blessings
 
 ![A gold-framed photograph in a shrine above the temple tank.](screenshots/blessings.png)
+
+### A Thousand Lamps
+
+![A radial wave of glowing agal deepam lamps lighting up the night temple courtyard.](screenshots/thousand-lamps.png)
 
 ## Selected visual credits
 
